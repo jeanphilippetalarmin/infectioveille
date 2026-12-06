@@ -2,9 +2,25 @@
   "nouvautes": {
     "semaine": "2026-11-30",
     "fin": "2026-12-06",
-    "maj": "2026-12-05",
+    "maj": "2026-12-06",
     "messages_cles": [],
     "nouveautes": [
+      {
+        "id": "auto-rss-b47d21855d7fe2eb6",
+        "date": "2026-12-04",
+        "date_detection": "2026-12-06",
+        "titre": "Ebola disease: Multi-country outbreak 2026",
+        "resume": "It was last updated on 4 December at 08:53. An outbreak of Ebola disease caused by Bundibugyo virus has been ongoing in the Democratic Republic of the Congo (DRC) since May 2026.",
+        "resume_original": "It was last updated on 4 December at 08:53. An outbreak of Ebola disease caused by Bundibugyo virus has been ongoing in the Democratic Republic of the Congo (DRC) since May 2026.",
+        "resume_mode": "Extrait de la source primaire (langue originale) — non évalué",
+        "langue_resume": "en",
+        "niveau_impact": 1,
+        "categorie": "Alerte épidémio",
+        "pathologie": "Surveillance et recommandations",
+        "source": "ECDC — mises à jour épidémiologiques",
+        "lien": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026",
+        "statut": "Extrait de la source primaire (langue originale) — non évalué"
+      },
       {
         "id": "auto-guide-3d93c6b03a8719f8a",
         "date_detection": "2026-12-05",
@@ -18,22 +34,6 @@
         "source": "NIH – VIH opportunistes",
         "lien": "https://clinicalinfo.hiv.gov/en/guidelines",
         "statut": "Index modifié — nouvelle recommandation non confirmée"
-      },
-      {
-        "id": "auto-rss-b47d21855d7fe2eb6",
-        "date": "2026-12-04",
-        "date_detection": "2026-12-05",
-        "titre": "Ebola disease: Multi-country outbreak 2026",
-        "resume": "It was last updated on 4 December at 08:53. An outbreak of Ebola disease caused by Bundibugyo virus has been ongoing in the Democratic Republic of the Congo (DRC) since May 2026.",
-        "resume_original": "It was last updated on 4 December at 08:53. An outbreak of Ebola disease caused by Bundibugyo virus has been ongoing in the Democratic Republic of the Congo (DRC) since May 2026.",
-        "resume_mode": "Extrait de la source primaire (langue originale) — non évalué",
-        "langue_resume": "en",
-        "niveau_impact": 1,
-        "categorie": "Alerte épidémio",
-        "pathologie": "Surveillance et recommandations",
-        "source": "ECDC — mises à jour épidémiologiques",
-        "lien": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026",
-        "statut": "Extrait de la source primaire (langue originale) — non évalué"
       },
       {
         "id": "auto-pmid-43139200",
@@ -60,33 +60,6 @@
         "revue": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
         "type_etude": "Article indexé (type non qualifié)",
         "doi": "10.1016/j.ijid.2026.109315",
-        "resume_disponible": true,
-        "langue_resume": "en",
-        "statut": "Extrait de la source primaire (langue originale) — non évalué"
-      },
-      {
-        "id": "auto-pmid-43139133",
-        "date": "2026-12-04",
-        "date_detection": "2026-12-05",
-        "date_type": "Date de publication indexée",
-        "titre": "Heterogeneity of Gram-positive bacteremia: Implications for management and research in Staphylococcus aureus and vancomycin-resistant Enterococcus bacteremia.",
-        "resume": "Both Staphylococcus aureus and vancomycin-resistant Enterococcus (VRE) bacteremia vary widely in syndromic presentation, host physiology, and pathogen characteristics, yet management guidelines and clinical research have relied on binary classifications and average treatment effects that obscure this heterogeneity. To characterize sources of heterogeneity in S. aureus and VRE bacteremia and synthesize their implications for management and future research.",
-        "resume_original": "Both Staphylococcus aureus and vancomycin-resistant Enterococcus (VRE) bacteremia vary widely in syndromic presentation, host physiology, and pathogen characteristics, yet management guidelines and clinical research have relied on binary classifications and average treatment effects that obscure this heterogeneity. To characterize sources of heterogeneity in S. aureus and VRE bacteremia and synthesize their implications for management and future research.",
-        "resume_mode": "Extrait de la source primaire (langue originale) — non évalué",
-        "niveau_impact": 1,
-        "categorie": "Publication",
-        "pathologie": "Infections de l’immunodéprimé",
-        "thematiques": [
-          "immuno"
-        ],
-        "source": "Cairns KA · Clin Microbiol Infect · 2026; S1198-743X(26)00687-7",
-        "reference": "Cairns KA · Clin Microbiol Infect · 2026; S1198-743X(26)00687-7",
-        "revue_abregee": "Clin Microbiol Infect",
-        "lien": "https://pubmed.ncbi.nlm.nih.gov/43139133/",
-        "auteur": "Cairns KA",
-        "revue": "Clinical microbiology and infection : the official publication of the European Society of Clinical Microbiology and Infectious Diseases",
-        "type_etude": "Article indexé (type non qualifié)",
-        "doi": "10.1016/j.cmi.2026.11.036",
         "resume_disponible": true,
         "langue_resume": "en",
         "statut": "Extrait de la source primaire (langue originale) — non évalué"
@@ -1930,30 +1903,6 @@
       "resume_mode": "Extrait de la source primaire (langue originale) — non évalué",
       "message_cle": "",
       "lien": "https://pubmed.ncbi.nlm.nih.gov/43139200/",
-      "acces": "Traduction automatique d’extraits de l’abstract ; texte intégral non relu."
-    },
-    {
-      "id": "auto-pmid-43139133",
-      "date": "2026-12-04",
-      "titre": "Heterogeneity of Gram-positive bacteremia: Implications for management and research in Staphylococcus aureus and vancomycin-resistant Enterococcus bacteremia.",
-      "auteur": "Cairns KA",
-      "revue": "Clinical microbiology and infection : the official publication of the European Society of Clinical Microbiology and Infectious Diseases",
-      "revue_abregee": "Clin Microbiol Infect",
-      "reference": "Cairns KA · Clin Microbiol Infect · 2026; S1198-743X(26)00687-7",
-      "type": "Article indexé (type non qualifié)",
-      "pathologie": "Infections de l’immunodéprimé",
-      "thematiques": [
-        "immuno"
-      ],
-      "doi": "10.1016/j.cmi.2026.11.036",
-      "date_type": "Date de publication indexée",
-      "date_detection": "2026-12-05",
-      "resume": "Both Staphylococcus aureus and vancomycin-resistant Enterococcus (VRE) bacteremia vary widely in syndromic presentation, host physiology, and pathogen characteristics, yet management guidelines and clinical research have relied on binary classifications and average treatment effects that obscure this heterogeneity. To characterize sources of heterogeneity in S. aureus and VRE bacteremia and synthesize their implications for management and future research.",
-      "resume_original": "Both Staphylococcus aureus and vancomycin-resistant Enterococcus (VRE) bacteremia vary widely in syndromic presentation, host physiology, and pathogen characteristics, yet management guidelines and clinical research have relied on binary classifications and average treatment effects that obscure this heterogeneity. To characterize sources of heterogeneity in S. aureus and VRE bacteremia and synthesize their implications for management and future research.",
-      "langue_resume": "en",
-      "resume_mode": "Extrait de la source primaire (langue originale) — non évalué",
-      "message_cle": "",
-      "lien": "https://pubmed.ncbi.nlm.nih.gov/43139133/",
       "acces": "Traduction automatique d’extraits de l’abstract ; texte intégral non relu."
     },
     {
@@ -6382,39 +6331,9 @@
       "resume": "L’ECDC signale 9 cas confirmés au Kenya et un cas au Nigeria, dans le contexte de l’épidémie en RDC ; la probabilité d’infection en UE/EEE demeure jugée très faible.",
       "source": "ECDC — Public health events (22/10)",
       "lien": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-10-22"
-    },
-    {
-      "id": "al-fr-arbo",
-      "titre": "Chikungunya et dengue : transmissions autochtones",
-      "zone": "France",
-      "niveau": "Élevé — vigilance diagnostique",
-      "date": "2026-10-21",
-      "resume": "27 épisodes en France hexagonale depuis le début de la surveillance renforcée 2026, dont 22 épisodes de chikungunya et 5 de dengue (situation arrêtée au 19/10).",
-      "source": "Santé publique France",
-      "lien": "https://www.santepubliquefrance.fr/maladies-a-transmission-vectorielle/chikungunya/bulletin-national/chikungunya-dengue-zika-et-27"
-    },
-    {
-      "id": "al-fr-wnv",
-      "titre": "West Nile : circulation autochtone en métropole",
-      "zone": "France",
-      "niveau": "Élevé — surveillance",
-      "date": "2026-10-21",
-      "resume": "195 cas autochtones signalés au 19 octobre dans plusieurs régions françaises ; chiffre cumulatif de saison.",
-      "source": "Santé publique France",
-      "lien": "https://www.santepubliquefrance.fr/maladies-a-transmission-vectorielle/chikungunya/bulletin-national/chikungunya-dengue-zika-et-27"
-    },
-    {
-      "id": "al-fr-ira",
-      "titre": "Infections respiratoires : surveillance hivernale",
-      "zone": "France",
-      "niveau": "Surveillance",
-      "date": "2026-10-21",
-      "resume": "Grippe et VRS au niveau de base ; COVID-19 à faible impact sur les soins selon le bulletin hebdomadaire.",
-      "source": "Santé publique France",
-      "lien": "https://www.santepubliquefrance.fr/infections-respiratoires-aigues/grippe/bulletin-national/infections-respiratoires-aigues-grippe-bronchiolite-covid-19-bulletin-du-21-octobre-2026"
     }
   ],
-  "maj_auto": "2026-12-05T17:24:19+01:00",
+  "maj_auto": "2026-12-06T17:24:55+01:00",
   "sources_automatiques": [
     "Santé publique France",
     "ECDC — mises à jour épidémiologiques",
@@ -6437,9 +6356,26 @@
     "OMS – recommandations",
     "NIH – VIH opportunistes"
   ],
-  "etat_collecte": "Métadonnées actualisées automatiquement le 2026-12-05 (8 signalements, 35 sources répondantes).",
-  "derniere_tentative": "2026-12-05",
+  "etat_collecte": "Métadonnées actualisées automatiquement le 2026-12-06 (1 signalements, 18 sources répondantes).",
+  "derniere_tentative": "2026-12-06",
   "erreurs_sources": [
+    "Europe PMC (Bactériémies et endocardites) : The read operation timed out",
+    "Europe PMC (Bon usage des anti-infectieux) : The read operation timed out",
+    "Europe PMC (Antibiorésistance) : The read operation timed out",
+    "Europe PMC (Immunodéprimés et hématologie) : HTTP Error 503: Service Temporarily Unavailable",
+    "Europe PMC (Mycologie invasive) : HTTP Error 503: Service Temporarily Unavailable",
+    "Europe PMC (Mycologie – diagnostic et antifongiques) : HTTP Error 503: Service Temporarily Unavailable",
+    "Europe PMC (Tuberculose et mycobactéries) : HTTP Error 503: Service Temporarily Unavailable",
+    "Europe PMC (VIH, PrEP et IST) : HTTP Error 503: Service Temporarily Unavailable",
+    "Europe PMC (Hépatites virales) : HTTP Error 503: Service Temporarily Unavailable",
+    "Europe PMC (Infections ostéo-articulaires) : HTTP Error 503: Service Temporarily Unavailable",
+    "Europe PMC (Infections respiratoires) : HTTP Error 503: Service Temporarily Unavailable",
+    "Europe PMC (Infections urinaires et digestives) : HTTP Error 503: Service Temporarily Unavailable",
+    "Europe PMC (Vaccinations) : HTTP Error 503: Service Temporarily Unavailable",
+    "Europe PMC (Arboviroses et infections émergentes) : HTTP Error 503: Service Temporarily Unavailable",
+    "Europe PMC (Pathologie du voyageur) : HTTP Error 503: Service Temporarily Unavailable",
+    "Europe PMC (Infections associées aux soins) : HTTP Error 500: Internal Server Error",
+    "Europe PMC (Tularémie et zoonoses) : HTTP Error 500: Internal Server Error",
     "Recommandations ISHAM – mycologie : catalogue non exploitable : 0 liens de référence"
   ],
   "suivi_recommandations": {
@@ -6449,7 +6385,7 @@
       "lien": "https://www.infectiologie.com/fr/recommandations.html",
       "empreinte": "147414405c061aea450e6930490cb60baa809577f3fe8a01744c3d4b5df6d73f",
       "nombre_liens": 66,
-      "dernier_controle": "2026-12-05",
+      "dernier_controle": "2026-12-06",
       "dernier_changement": null,
       "statut": "Index vérifié – aucun changement détecté"
     },
@@ -6459,7 +6395,7 @@
       "lien": "https://www.has-sante.fr/jcms/c_2742985/fr/vaccination",
       "empreinte": "932bffc03b99f9f598981280404cf76b4d05a2627c35279c98663dfeda9fa2fc",
       "nombre_liens": 157,
-      "dernier_controle": "2026-12-05",
+      "dernier_controle": "2026-12-06",
       "dernier_changement": "2026-11-17",
       "statut": "Index vérifié – aucun changement détecté"
     },
@@ -6469,7 +6405,7 @@
       "lien": "https://www.idsociety.org/practice-guideline/all-practice-guidelines/",
       "empreinte": "cd8c6d97eeac60549b6ee3586b3abaa53f13f8746df3b3bb290b431c5860e572",
       "nombre_liens": 135,
-      "dernier_controle": "2026-12-05",
+      "dernier_controle": "2026-12-06",
       "dernier_changement": "2026-11-20",
       "statut": "Index vérifié – aucun changement détecté"
     },
@@ -6479,7 +6415,7 @@
       "lien": "https://www.escmid.org/guidelines-journals/guidelines/published-guidelines/",
       "empreinte": "56b54fc072cec0f85619512cedf89679a5f85842d95af4d719a484ff72f0d649",
       "nombre_liens": 18,
-      "dernier_controle": "2026-12-05",
+      "dernier_controle": "2026-12-06",
       "dernier_changement": null,
       "statut": "Index vérifié – aucun changement détecté"
     },
@@ -6489,7 +6425,7 @@
       "lien": "https://ecil-leukaemia.com/en/resources/publications",
       "empreinte": "19539d9a63ee89ca5b464ff377e4e585cfd02cb7a4ae1ef331ae1b7ea1a7aa7d",
       "nombre_liens": 3,
-      "dernier_controle": "2026-12-05",
+      "dernier_controle": "2026-12-06",
       "dernier_changement": null,
       "statut": "Index vérifié – aucun changement détecté"
     },
@@ -6499,7 +6435,7 @@
       "lien": "https://www.ecil-leukaemia.com/en/resources/resources-ecil",
       "empreinte": "0eaed879c7553a1d411fceceb4ab421a00ff853e27708ef65d5daa9dfa4f3f3c",
       "nombre_liens": 78,
-      "dernier_controle": "2026-12-05",
+      "dernier_controle": "2026-12-06",
       "dernier_changement": null,
       "statut": "Index vérifié – aucun changement détecté"
     },
@@ -6509,7 +6445,7 @@
       "lien": "https://www.ecmm.info/guidelines/",
       "empreinte": "bca918d69a27c5877db4328ffa62166546d186145231e54097054a9a8603f467",
       "nombre_liens": 9,
-      "dernier_controle": "2026-12-05",
+      "dernier_controle": "2026-12-06",
       "dernier_changement": null,
       "statut": "Index vérifié – aucun changement détecté"
     },
@@ -6526,7 +6462,7 @@
       "lien": "https://www.eacsociety.org/guidelines/eacs-guidelines/",
       "empreinte": "bbd24d6841ff4f5b027e0b5eb67d35773e6d400d5b7e031ca9272399331a4d13",
       "nombre_liens": 11,
-      "dernier_controle": "2026-12-05",
+      "dernier_controle": "2026-12-06",
       "dernier_changement": null,
       "statut": "Index vérifié – aucun changement détecté"
     },
@@ -6536,7 +6472,7 @@
       "lien": "https://bhiva.org/clinical-guidelines/",
       "empreinte": "ea2b4cb3f594f442d2ab71173df2daafde6776e0f49414de574958db0b49a438",
       "nombre_liens": 14,
-      "dernier_controle": "2026-12-05",
+      "dernier_controle": "2026-12-06",
       "dernier_changement": null,
       "statut": "Index vérifié – aucun changement détecté"
     },
@@ -6546,7 +6482,7 @@
       "lien": "https://anrs.fr/actualites/actualites/vih-nouvelles-recommandations-de-bonne-pratique/",
       "empreinte": "51bfbc47eaebb7ac9c47f65cbf92d8c74a060b23a9311ee720f92bead09cf1dc",
       "nombre_liens": 44,
-      "dernier_controle": "2026-12-05",
+      "dernier_controle": "2026-12-06",
       "dernier_changement": null,
       "statut": "Index vérifié – aucun changement détecté"
     },
@@ -6556,7 +6492,7 @@
       "lien": "https://www.sf2h.net/publications.html",
       "empreinte": "3b48c168cc8ff0dfcf4d8bb6d11227212e7ed70db2eb83e9a4a840e650bd5f24",
       "nombre_liens": 16,
-      "dernier_controle": "2026-12-05",
+      "dernier_controle": "2026-12-06",
       "dernier_changement": "2026-11-10",
       "statut": "Index vérifié – aucun changement détecté"
     },
@@ -6566,7 +6502,7 @@
       "lien": "https://www.sfm-microbiologie.org/categories/sections-gt/comite-de-lantibiogramme/",
       "empreinte": "d3e4800346acd3777c1b9450e61e90d5b4f45d0951f9b573eb5df87828026da0",
       "nombre_liens": 3,
-      "dernier_controle": "2026-12-05",
+      "dernier_controle": "2026-12-06",
       "dernier_changement": null,
       "statut": "Index vérifié – aucun changement détecté"
     },
@@ -6576,7 +6512,7 @@
       "lien": "https://www.who.int/publications/who-guidelines",
       "empreinte": "5a80cbfcb70912e2a4d8508481347a64ea760f678ab2d35b8ce453eb84035388",
       "nombre_liens": 26,
-      "dernier_controle": "2026-12-05",
+      "dernier_controle": "2026-12-06",
       "dernier_changement": "2026-12-04",
       "statut": "Index vérifié – aucun changement détecté"
     },
@@ -6586,9 +6522,9 @@
       "lien": "https://clinicalinfo.hiv.gov/en/guidelines",
       "empreinte": "4d7d1ae4dd33aa29fef1e293668c8673e03b771d0ae14daf201842d5630f3aa8",
       "nombre_liens": 20,
-      "dernier_controle": "2026-12-05",
+      "dernier_controle": "2026-12-06",
       "dernier_changement": "2026-12-05",
-      "statut": "Modification détectée – examen humain requis"
+      "statut": "Index vérifié – aucun changement détecté"
     }
   },
   "resume_enrichis": 0,
